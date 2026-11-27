@@ -1,0 +1,15 @@
+# 本机中间产物，不要提交
+build/
+cmake-build-*/
+.idea/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+*.launch
+.DS_Store
+
+# 可选：提交前忽略的临时文件
+*.autosave
